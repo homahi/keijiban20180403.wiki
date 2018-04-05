@@ -19,6 +19,6 @@ node index.js
 Server Start
 ```
 ## 3. ブラウザで確認  
-http://localhost:8000/  
+http://localhost:8000/index
 
 にアクセス出来れば、nodeサーバー起動完了
